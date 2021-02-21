@@ -1,5 +1,9 @@
 # Entwicklungsumgebungs-Dokumentation
 
+## Begründung:
+
+Aufgrunddessen das ich in meiner täglichen Arbeit in der Firma nichts in richtung Web-Entwicklung als auch in richtung Datenbanken mache viel meine Auswahl der Software auf folgende, da wir diese in der Berufsschule angeschnitten haben.
+
 ## Softwaren und Versionen:
 
 _**XAMPP -**_ für Windows-x64 7.3.27 v3.2.4
@@ -14,4 +18,4 @@ _**MySQLWorkbench -**_ für Windows-x86, 32-bit 8.0.23.0
 
 ## Programmiersprachen:
 
-_**PHP, SQL**_
+_**PHP, SQL, MySQL - Datenbankverwaltungssystem**_

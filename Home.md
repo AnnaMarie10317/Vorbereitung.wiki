@@ -33,6 +33,8 @@ Normalformen Überprüfen
 
 Test: mit MariaDB verbinden
 
+In der Workbench als auch mittels MySQLClient(nur mit enter ausführen)
+
 Doku
 
 # == 3. PHP == 

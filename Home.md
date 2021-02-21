@@ -39,3 +39,10 @@ Doku
 
 # == 3. PHP == 
 
+In Xampp Hpdocs Bootstrap Ordner Kopieren
+
+XAMPP starten
+
+VisualStudioCode-AddFolderToWorkspace
+
+Chrome localhost/PfadAbHpdocsFolderZuIndexFile

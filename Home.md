@@ -27,7 +27,13 @@ https://code.visualstudio.com/download
 
 # == 2. Datenbankmodel == 
 
-Tipps: TabellenNamen groß, SpaltenNamen klein, Eigenschaften und Beziehungen einstellen, Inserts hinzufügen, links Datenbankname angeben, DatabaseForwardEngineer-MariaDB wählen-InsertsAktivieren-DropSchemaAktivieren-vll.SelectsWegSpeichern
+Tipps: TabellenNamen groß, SpaltenNamen klein, Eigenschaften und Beziehungen einstellen, Inserts hinzufügen, links Datenbankname angeben, DatabaseForwardEngineer-MariaDB wählen-InsertsAktivieren-DropSchemaAktivieren-SelectsWegSpeichern
+
+
+Straße, Hausnummer (string weil 1/4 z.B.)  und PLZ, ort
+
+Betrag, Zahlungsweise, ?Datum berücksichtigen?
+
 
 Normalformen Überprüfen
 

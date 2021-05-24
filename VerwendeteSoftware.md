@@ -4,6 +4,8 @@
 
 Aufgrunddessen das ich in meiner täglichen Arbeit in der Firma nichts in richtung Web-Entwicklung als auch in richtung Datenbanken mache viel meine Auswahl der Software auf folgende, da wir diese in der Berufsschule angeschnitten haben.
 
+Weiters erwähnenswert ist die Verwendung von Bootstrab da diese eine dynamische Seitenskalierung vereinfacht.
+
 ## Softwaren und Versionen:
 
 _**XAMPP -**_ für Windows-x64 7.3.27 v3.2.4

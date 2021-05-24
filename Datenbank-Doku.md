@@ -31,3 +31,7 @@ _**Ebenso ist es nicht möglich einen falsch angegebenen Wert in ein String-Feld
 INSERT INTO genre (gen_id, gen_name) VALUES (10, Oper);
 
 Error Code: 1054. Unknown column 'Oper' in 'field list'
+
+## Erklärung:
+
+Beschreibung aller Programatorischen probleme bzw. erläuterung zu gewissen tabellen z.B. zahlung

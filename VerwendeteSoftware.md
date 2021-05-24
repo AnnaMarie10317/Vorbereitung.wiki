@@ -20,4 +20,4 @@ _**MySQLWorkbench -**_ für Windows-x86, 32-bit 8.0.23.0
 
 ## Programmiersprachen:
 
-_**PHP, SQL, MySQL - Datenbankverwaltungssystem**_
+_**PHP/HTML, SQL, MySQL - Datenbankverwaltungssystem**_
